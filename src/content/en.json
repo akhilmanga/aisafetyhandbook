@@ -95,8 +95,7 @@
       "slugs": [
         "glossary",
         "timeline",
-        "beginner-faq",
-        "about-this-edition"
+        "beginner-faq"
       ]
     }
   ],
@@ -160,7 +159,7 @@
             ],
             [
               "Appendices",
-              "Glossary, timeline, beginner questions, and a note on how this edition was verified"
+              "Glossary, timeline, and beginner questions"
             ]
           ],
           "html_rows": [
@@ -206,7 +205,7 @@
             ],
             [
               "Appendices",
-              "Glossary, timeline, beginner questions, and a note on how this edition was verified"
+              "Glossary, timeline, and beginner questions"
             ]
           ],
           "header": true
@@ -7952,88 +7951,6 @@
           "type": "p",
           "text": "Because the field moves faster than peer review. A result announced on a laboratory’s website or a preprint server can be read, checked and built on within weeks; the same result in a journal may take a year to appear. The cost is that blog posts are not independently checked, which is why the handbook cites the primary source — the paper, the dataset, the announcement — and describes which claims have been replicated and which have not. Chapter 30 explains how to read the field’s output critically.",
           "html": "Because the field moves faster than peer review. A result announced on a laboratory’s website or a preprint server can be read, checked and built on within weeks; the same result in a journal may take a year to appear. The cost is that blog posts are not independently checked, which is why the handbook cites the primary source — the paper, the dataset, the announcement — and describes which claims have been replicated and which have not. Chapter 30 explains how to read the field’s output critically."
-        }
-      ]
-    },
-    {
-      "slug": "about-this-edition",
-      "number": "about",
-      "title": "About This Edition",
-      "blocks": [
-        {
-          "type": "dek",
-          "text": "How version 1.0 was researched, checked and built.",
-          "html": "How version 1.0 was researched, checked and built."
-        },
-        {
-          "type": "p",
-          "text": "This is version 1.0 of the AI Safety Handbook, updated to January 1, 2027. It replaces the September 2026 edition.",
-          "html": "This is version 1.0 of the AI Safety Handbook, updated to January 1, 2027. It replaces the September 2026 edition."
-        },
-        {
-          "type": "h2",
-          "text": "What changed"
-        },
-        {
-          "type": "p",
-          "text": "The structure is new. The earlier edition organised the field into eight parts built around seven career tracks. This edition keeps the career material but puts the technical and institutional content first: core concepts (Part II), the philosophy of AI minds (Part III), hardware, compute and security (Part IV), and governance (Part V). Three subjects that were thin or absent before now have chapters of their own: AI digital minds and model welfare, compute governance and verification, and the research platforms — starting with alphaXiv — through which the field now reads itself.",
-          "html": "The structure is new. The earlier edition organised the field into eight parts built around seven career tracks. This edition keeps the career material but puts the technical and institutional content first: core concepts (Part II), the philosophy of AI minds (Part III), hardware, compute and security (Part IV), and governance (Part V). Three subjects that were thin or absent before now have chapters of their own: AI digital minds and model welfare, compute governance and verification, and the research platforms — starting with alphaXiv — through which the field now reads itself."
-        },
-        {
-          "type": "p",
-          "text": "The text has been rewritten. Every chapter opener that repeated its own introduction has been removed, as have the end-of-part question lists that recurred across the book. Tables that listed fellowships, organisations and videos have been rebuilt from primary sources and checked against the current pages of the organisations concerned.",
-          "html": "The text has been rewritten. Every chapter opener that repeated its own introduction has been removed, as have the end-of-part question lists that recurred across the book. Tables that listed fellowships, organisations and videos have been rebuilt from primary sources and checked against the current pages of the organisations concerned."
-        },
-        {
-          "type": "p",
-          "text": "Every link is clickable. The previous edition named resources without embedding links; this edition embeds them, and restricts them to sources a reader might reasonably want to consult: the paper behind a result, the official page of an organisation, the recorded talk by the person who did the work.",
-          "html": "Every link is clickable. The previous edition named resources without embedding links; this edition embeds them, and restricts them to sources a reader might reasonably want to consult: the paper behind a result, the official page of an organisation, the recorded talk by the person who did the work."
-        },
-        {
-          "type": "h2",
-          "text": "How the edition was researched"
-        },
-        {
-          "type": "p",
-          "text": "Research for this edition was conducted between December 2026 and January 2027 against live sources. Facts about organisations, people, laws and research results were taken from primary pages: laboratory websites and model cards, arXiv, government publications, court documents, and the organisations’ own announcements. News articles and third-party opportunity listings are not used as links. Where a source could not be opened, the fact was left out rather than repeated from memory.",
-          "html": "Research for this edition was conducted between December 2026 and January 2027 against live sources. Facts about organisations, people, laws and research results were taken from primary pages: laboratory websites and model cards, arXiv, government publications, court documents, and the organisations’ own announcements. News articles and third-party opportunity listings are not used as links. Where a source could not be opened, the fact was left out rather than repeated from memory."
-        },
-        {
-          "type": "p",
-          "text": "Time-sensitive facts carry their date. The leadership of an organisation, the status of a bill or the capabilities of a model were true when written and may have changed; the linked source shows the date of the original.",
-          "html": "Time-sensitive facts carry their date. The leadership of an organisation, the status of a bill or the capabilities of a model were true when written and may have changed; the linked source shows the date of the original."
-        },
-        {
-          "type": "h2",
-          "text": "What the handbook does not claim"
-        },
-        {
-          "type": "p",
-          "text": "It does not claim to be neutral. The decision to treat catastrophic risk as a serious subject reflects the judgement of a substantial part of the research community, and Chapter 17 presents the case made by those who disagree. It does not claim completeness: a field that publishes thousands of papers a year cannot be summarised without omission, and the selection of what to include is a judgement. And it does not claim certainty about any forecast. Statements about what AI systems will be able to do are attributed to the people or studies that made them.",
-          "html": "It does not claim to be neutral. The decision to treat catastrophic risk as a serious subject reflects the judgement of a substantial part of the research community, and Chapter 17 presents the case made by those who disagree. It does not claim completeness: a field that publishes thousands of papers a year cannot be summarised without omission, and the selection of what to include is a judgement. And it does not claim certainty about any forecast. Statements about what AI systems will be able to do are attributed to the people or studies that made them."
-        },
-        {
-          "type": "h2",
-          "text": "A note on names"
-        },
-        {
-          "type": "p",
-          "text": "Researchers and organisations are named where the work matters for understanding a result or finding a resource. The handbook does not rank people, and inclusion in a table of researchers means only that the person’s work is frequently cited in the domain, not that they endorse the handbook’s framing.",
-          "html": "Researchers and organisations are named where the work matters for understanding a result or finding a resource. The handbook does not rank people, and inclusion in a table of researchers means only that the person’s work is frequently cited in the domain, not that they endorse the handbook’s framing."
-        },
-        {
-          "type": "h2",
-          "text": "Reporting errors"
-        },
-        {
-          "type": "p",
-          "text": "Every factual claim in the handbook is linked to a source, or should be. A reader who finds a claim that its source does not support, or a link that no longer resolves, has found an error in the handbook; the source is the authority, not the text.",
-          "html": "Every factual claim in the handbook is linked to a source, or should be. A reader who finds a claim that its source does not support, or a link that no longer resolves, has found an error in the handbook; the source is the authority, not the text."
-        },
-        {
-          "type": "p",
-          "text": "This website and the PDF are version 1.0, updated to 1 January 2027. The revision adds the export-control statute that took effect that day, the December 2026 reports on concealment and monitor evasion, and the reading tools alphaXiv added in late 2026. The $3.5 billion figure associated with Coefficient Giving is a commitment to GiveWell’s global-health recommendations, most of it outside AI safety; the safety grants described in this edition are the separate awards named in Chapters 28 and 33.",
-          "html": "This website and the PDF are version 1.0, updated to 1 January 2027. The revision adds the export-control statute that took effect that day, the December 2026 reports on concealment and monitor evasion, and the reading tools alphaXiv added in late 2026. The $3.5 billion figure associated with Coefficient Giving is a commitment to GiveWell’s global-health recommendations, most of it outside AI safety; the safety grants described in this edition are the separate awards named in Chapters 28 and 33."
         }
       ]
     }

@@ -216,7 +216,6 @@ def revise(lang: str) -> None:
         # US chapter: append near the end so the December status sentence is followed by the January distinction.
         docs["governance-us-eu-uk"]["blocks"].append(EN_US)
         docs["timeline"]["blocks"].append(EN_TIME)
-        docs["about-this-edition"]["blocks"].append(EN_ABOUT)
     else:
         insert_after_heading(docs["compute-governance"]["blocks"], "19.3", [ZH_COMPUTE])
         insert_after_heading(
@@ -234,7 +233,6 @@ def revise(lang: str) -> None:
         insert_after_heading(docs["scheming-and-sabotage"]["blocks"], "11.5", [ZH_SCHEME])
         docs["governance-us-eu-uk"]["blocks"].append(ZH_US)
         docs["timeline"]["blocks"].append(ZH_TIME)
-        docs["about-this-edition"]["blocks"].append(ZH_ABOUT)
 
     path.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print("revised", path)

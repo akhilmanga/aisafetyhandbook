@@ -58,7 +58,6 @@ DOCS = [
     ("glossary", "glossary"),
     ("timeline", "timeline"),
     ("beginner-faq", "faq"),
-    ("about-this-edition", "about"),
 ]
 
 PARTS = {
@@ -72,7 +71,7 @@ PARTS = {
         {"id": "VII", "title": "The Organizations", "slugs": ["frontier-labs", "research-organizations", "startups"]},
         {"id": "VIII", "title": "Reading the Field", "slugs": ["alphaxiv-and-platforms", "learning-library"]},
         {"id": "IX", "title": "Programs, Funding and Careers", "slugs": ["fellowships", "funding-jobs-communities", "career-roadmaps"]},
-        {"id": "ref", "title": "Reference", "slugs": ["glossary", "timeline", "beginner-faq", "about-this-edition"]},
+        {"id": "ref", "title": "Reference", "slugs": ["glossary", "timeline", "beginner-faq"]},
     ],
     "zh": [
         {"id": "I", "title": "总体导览", "slugs": ["what-ai-safety-is", "short-history", "how-modern-ai-works", "map-of-the-field"]},
@@ -84,7 +83,7 @@ PARTS = {
         {"id": "VII", "title": "组织", "slugs": ["frontier-labs", "research-organizations", "startups"]},
         {"id": "VIII", "title": "阅读这个领域", "slugs": ["alphaxiv-and-platforms", "learning-library"]},
         {"id": "IX", "title": "项目、资助与职业", "slugs": ["fellowships", "funding-jobs-communities", "career-roadmaps"]},
-        {"id": "ref", "title": "参考资料", "slugs": ["glossary", "timeline", "beginner-faq", "about-this-edition"]},
+        {"id": "ref", "title": "参考资料", "slugs": ["glossary", "timeline", "beginner-faq"]},
     ],
 }
 
