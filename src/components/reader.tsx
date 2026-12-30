@@ -138,13 +138,13 @@ function Glance({ lang }: { lang: Lang }) {
     lang === "zh"
       ? [
           ["3.6 个月", "软件任务时长的翻倍时间"],
-          ["4% → 41%", "Remote Labor Index，2026 年 1 月至 11 月"],
+          ["52.92%", "Remote Labor Index 公布的最佳成绩"],
           ["100+", "《国际 AI 安全报告 2026》的作者"],
           ["2027 年 1 月 1 日", "美国芯片安全机制法律生效"],
         ]
       : [
           ["3.6 months", "Doubling time of agent software-task length"],
-          ["4% → 41%", "Remote Labor Index, January to November 2026"],
+          ["52.92%", "Best published score on the Remote Labor Index"],
           ["100+", "Authors of the International AI Safety Report 2026"],
           ["1 January 2027", "US chip-security statute takes effect"],
         ];

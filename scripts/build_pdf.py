@@ -81,9 +81,9 @@ def document(lang: str) -> str:
         extra = ""
         if slug == "field-at-a-glance":
             extra = (
-                "<p>3.6 months — doubling time of agent software-task length. 4% to 41% — Remote Labor Index, January to November 2026. 100+ authors of the International AI Safety Report 2026. On 1 January 2027 the US Export Controls Modernization Act became law and required chip security mechanisms on covered advanced chips shipped abroad.</p>"
+                "<p>3.6 months — doubling time of agent software-task length. 52.92% — best published score on the Remote Labor Index. 100+ authors of the International AI Safety Report 2026. On 1 January 2027 the US Export Controls Modernization Act became law and required chip security mechanisms on covered advanced chips shipped abroad.</p>"
                 if not zh
-                else "<p>3.6 个月：智能体软件任务时长的翻倍时间。4% 至 41%：Remote Labor Index 在 2026 年 1 月至 11 月的变化。100+：《国际 AI 安全报告 2026》的作者。2027 年 1 月 1 日，美国《出口管制现代化法》生效，要求对出口的受覆盖先进芯片施加芯片安全机制。</p>"
+                else "<p>3.6 个月：智能体软件任务时长的翻倍时间。52.92%：Remote Labor Index 公布的最佳成绩。100+：《国际 AI 安全报告 2026》的作者。2027 年 1 月 1 日，美国《出口管制现代化法》生效，要求对出口的受覆盖先进芯片施加芯片安全机制。</p>"
             )
         body.append(f"<section class='chapter'><p class='kicker'>{'开始之前' if zh else 'Before you begin'}</p><h1>{html.escape(doc['title'])}</h1>{extra}{blocks_html(usable)}</section>")
     for doc in data["docs"]:

@@ -14,7 +14,7 @@ export function LandingPage({ lang }: { lang: Lang }) {
   return (
     <div className="landing min-h-screen bg-[#DFE8F6] text-[#102033]">
       <header className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-5 py-5">
-        <p className="text-xs font-medium tracking-[0.18em] text-[#1d4f86] uppercase">{copy.kicker}</p>
+        <p className="text-xs font-medium tracking-[0.18em] text-[#1d4f86] uppercase">{copy.title}</p>
         <Link href={homeHref(other)} className="shrink-0 text-sm text-[#102033] underline-offset-4 hover:underline">
           {copy.other}
         </Link>
@@ -23,7 +23,6 @@ export function LandingPage({ lang }: { lang: Lang }) {
       <main className="mx-auto max-w-6xl px-5 pb-16">
         <section className="grid gap-10 border-y border-[#408BDF]/30 py-12 lg:grid-cols-[1.15fr_0.85fr] lg:items-end">
           <div>
-            <p className="mb-4 text-sm tracking-[0.18em] text-[#408BDF]">V1</p>
             <h1 className="max-w-xl font-[family-name:var(--font-serif)] text-5xl leading-[0.95] tracking-tight text-[#102033] sm:text-7xl">
               {copy.title}
             </h1>

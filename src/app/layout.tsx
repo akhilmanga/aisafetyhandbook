@@ -28,16 +28,20 @@ const serifSc = Noto_Serif_SC({
 export const metadata: Metadata = {
   title: "AI Safety Handbook",
   description:
-    "Version 1.0, updated to 1 January 2027. A field manual for alignment, evaluation, control, governance, compute and security.",
+    "A field manual for alignment, evaluation, control, governance, compute and security.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="en"
+      suppressHydrationWarning
       className={`${sans.variable} ${serif.variable} ${sansSc.variable} ${serifSc.variable} h-full antialiased`}
     >
-      <body className="min-h-full bg-[#DFE8F6] font-[family-name:var(--font-sans)] text-[#141414]">
+      <body
+        suppressHydrationWarning
+        className="min-h-full bg-[#DFE8F6] font-[family-name:var(--font-sans)] text-[#141414]"
+      >
         <HtmlLang lang="en" />
         {children}
       </body>
