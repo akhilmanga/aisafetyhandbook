@@ -36,15 +36,14 @@ export function LandingPage({ lang }: { lang: Lang }) {
               >
                 {copy.enter}
               </Button>
-              <Button
-                variant="outline"
-                className="h-11 rounded-none border-[#408BDF] bg-[#BAD3F1] px-5 text-[#102033] hover:bg-[#a9c8ec]"
-                onClick={() => {
-                  window.location.href = copy.pdfHref;
-                }}
+              <a
+                href={copy.pdfFile}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex h-11 items-center rounded-none border border-[#408BDF] bg-[#BAD3F1] px-5 text-sm font-medium text-[#102033] hover:bg-[#a9c8ec]"
               >
                 {copy.pdf}
-              </Button>
+              </a>
             </div>
           </div>
 

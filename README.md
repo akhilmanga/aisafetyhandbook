@@ -8,8 +8,8 @@ The English site starts at `/`. The Chinese edition starts at `/zh`.
 
 ## PDFs
 
-- English: open `/pdf`, file `public/AI_Safety_Handbook_V1_Jan2027.pdf`
-- Chinese: open `/zh/pdf`, file `public/AI_Safety_Handbook_V1_Jan2027_CN.pdf`
+- English: **Download PDF** on `/` opens `public/AI_Safety_Handbook_V1_Jan2027.pdf` in a new tab. The same file is also at `/pdf`.
+- Chinese: **下载 PDF** on `/zh` opens `public/AI_Safety_Handbook_V1_Jan2027_CN.pdf` in a new tab. The same file is also at `/zh/pdf`.
 
 ## Run locally
 
