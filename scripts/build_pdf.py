@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the V1 handbook PDFs with the original navy, white and amber palette."""
+"""Build the V1 handbook PDFs in the website colours."""
 
 from __future__ import annotations
 
@@ -104,41 +104,46 @@ def document(lang: str) -> str:
 <meta charset="utf-8"/>
 <title>{html.escape(title)}</title>
 <style>
-  @page {{ size: A4; margin: 18mm 16mm 18mm; }}
-  * {{ box-sizing: border-box; }}
-  body {{ margin: 0; color: #15181d; font-family: {font}; font-size: 11pt; line-height: 1.45; }}
-  a {{ color: #1e3a5f; }}
+  @page {{ size: A4; margin: 16mm 15mm 16mm; }}
+  * {{ box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; }}
+  html, body {{ margin: 0; background: #F4EFE4; color: #141414; font-family: {font}; font-size: 11pt; line-height: 1.45; }}
+  a {{ color: #141414; text-decoration: underline; }}
   .cover {{
     page-break-after: always;
-    height: 250mm;
-    background: #0f1b2d;
-    color: #f4f7fb;
-    padding: 22mm 18mm;
+    height: 262mm;
+    background: #DFE8F6;
+    box-shadow: 0 4mm 0 #DFE8F6;
+    color: #102033;
+    padding: 16mm 14mm;
     position: relative;
   }}
-  .cover .frame {{ border: 1px solid #5ca4e6; height: 100%; padding: 16mm 14mm; position: relative; }}
-  .cover .kicker {{ color: #5ca4e6; letter-spacing: 0.28em; font-size: 9pt; text-transform: uppercase; }}
-  .cover h1 {{ font-size: 42pt; line-height: 0.95; margin: 28mm 0 8mm; font-weight: 700; }}
-  .rule {{ width: 42mm; height: 3px; background: #d98e3a; margin: 8mm 0; }}
-  .cover .dek {{ color: #b9c7d9; font-size: 12pt; max-width: 140mm; }}
-  .cover .author {{ position: absolute; left: 14mm; bottom: 22mm; letter-spacing: 0.28em; font-size: 10pt; }}
-  .cover .meta {{ position: absolute; left: 14mm; right: 14mm; bottom: 12mm; display: flex; justify-content: space-between; color: #8ea0b5; font-size: 8.5pt; letter-spacing: 0.16em; text-transform: uppercase; }}
-  .quote {{ page-break-after: always; padding-top: 70mm; }}
-  .quote p {{ font-size: 18pt; line-height: 1.35; }}
-  .quote .src {{ margin-top: 10mm; color: #39424f; letter-spacing: 0.08em; font-size: 8.5pt; text-transform: uppercase; }}
-  h1 {{ font-size: 22pt; line-height: 1.15; margin: 0 0 4mm; }}
-  h2 {{ font-size: 13pt; color: #1e3a5f; margin: 7mm 0 2mm; }}
-  .kicker {{ color: #2d6cb5; letter-spacing: 0.16em; font-size: 8pt; text-transform: uppercase; }}
-  .dek {{ font-size: 12.5pt; color: #39424f; }}
-  .chapter {{ page-break-before: always; }}
-  .toc {{ page-break-after: always; }}
-  .toc-part {{ margin: 4mm 0 1mm; color: #2d6cb5; font-size: 9pt; letter-spacing: 0.12em; text-transform: uppercase; }}
-  .toc-item {{ margin: 0.6mm 0; }}
-  .toc-item span {{ display: inline-block; width: 12mm; color: #5b6775; }}
+  .cover .frame {{ border: 1.5px solid #408BDF; height: 100%; padding: 16mm 14mm; position: relative; background: #DFE8F6; }}
+  .cover .kicker {{ color: #1d4f86; letter-spacing: 0.22em; font-size: 9pt; text-transform: uppercase; }}
+  .cover h1 {{ font-size: 42pt; line-height: 0.95; margin: 26mm 0 8mm; font-weight: 700; color: #102033; }}
+  .rule {{ width: 42mm; height: 4px; background: #408BDF; margin: 8mm 0; }}
+  .cover .dek {{ color: #1c334d; font-size: 12pt; max-width: 140mm; }}
+  .cover .author {{ position: absolute; left: 14mm; bottom: 22mm; letter-spacing: 0.28em; font-size: 10pt; color: #102033; }}
+  .cover .meta {{ position: absolute; left: 14mm; right: 14mm; bottom: 12mm; display: flex; justify-content: space-between; color: #1d4f86; font-size: 8.5pt; letter-spacing: 0.16em; text-transform: uppercase; }}
+  .quote {{ page-break-after: always; min-height: 262mm; padding: 68mm 8mm 12mm; background: #DFE8F6; color: #102033; box-shadow: 0 4mm 0 #DFE8F6; }}
+  .quote p {{ font-size: 18pt; line-height: 1.35; color: #102033; }}
+  .quote .src {{ margin-top: 10mm; color: #1d4f86; letter-spacing: 0.08em; font-size: 8.5pt; text-transform: uppercase; }}
+  h1 {{ font-size: 22pt; line-height: 1.15; margin: 0 0 4mm; color: #141414; }}
+  h2 {{ font-size: 13pt; color: #141414; margin: 7mm 0 2mm; }}
+  .kicker {{ color: #1d4f86; letter-spacing: 0.16em; font-size: 8pt; text-transform: uppercase; }}
+  .dek {{ font-size: 12.5pt; color: #141414; }}
+  .chapter {{ page-break-before: always; background: #F4EFE4; }}
+  .chapter .kicker {{ color: #141414; }}
+  .toc {{ page-break-after: always; min-height: 262mm; background: #DFE8F6; color: #102033; box-shadow: 0 4mm 0 #DFE8F6; }}
+  .toc h1 {{ color: #102033; margin-bottom: 2mm; }}
+  .toc-part {{ margin: 2.1mm 0 0.3mm; color: #1d4f86; font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; }}
+  .toc-item {{ margin: 0.15mm 0; font-size: 10.4pt; line-height: 1.28; color: #102033; }}
+  .toc-item span {{ display: inline-block; width: 12mm; color: #1d4f86; }}
   table {{ width: 100%; border-collapse: collapse; margin: 3mm 0; font-size: 9.5pt; }}
-  td, th {{ border-bottom: 0.2mm solid #ddd; padding: 1.4mm 1.6mm; vertical-align: top; text-align: left; }}
-  th {{ color: #1e3a5f; }}
-  .label {{ letter-spacing: 0.12em; font-size: 8.5pt; text-transform: uppercase; color: #1e3a5f; }}
+  tr {{ break-inside: avoid; page-break-inside: avoid; }}
+  td, th {{ border-bottom: 0.2mm solid #14141433; padding: 1.4mm 1.6mm; vertical-align: top; text-align: left; }}
+  th {{ color: #141414; background: #F3EBDD; }}
+  .label {{ letter-spacing: 0.12em; font-size: 8.5pt; text-transform: uppercase; color: #141414; }}
+  .toc .kicker {{ color: #1d4f86; }}
 </style>
 </head>
 <body>
