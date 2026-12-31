@@ -8,6 +8,8 @@ import json
 import subprocess
 from pathlib import Path
 
+import pymupdf
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "public"
 
@@ -195,7 +197,37 @@ def main() -> None:
             subprocess.run(["pkill", "-f", f"print-to-pdf={pdf_path}"], check=False)
         if not pdf_path.exists() or pdf_path.stat().st_size < 10000:
             raise SystemExit(f"PDF was not written: {pdf_path}")
+        paint_page_edges(pdf_path)
         print(name, pdf_path.stat().st_size)
+
+
+BLUE = (0xDF / 255, 0xE8 / 255, 0xF6 / 255)
+CREAM = (0xF4 / 255, 0xEF / 255, 0xE4 / 255)
+
+
+def page_fill(page: pymupdf.Page) -> tuple[float, float, float]:
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(0.25, 0.25), alpha=False)
+    blue = cream = 0
+    for y in range(0, pix.height, 2):
+        for x in range(0, pix.width, 2):
+            red, green, blue_channel = pix.pixel(x, y)
+            if blue_channel > red + 8 and blue_channel > 200:
+                blue += 1
+            elif red > 230 and green > 220 and blue_channel > 200:
+                cream += 1
+    return BLUE if blue > cream else CREAM
+
+
+def paint_page_edges(pdf_path: Path) -> None:
+    """Carry the page colour into the print margin so text sits inside the sheet, not on its edge."""
+    doc = pymupdf.open(pdf_path)
+    for page in doc:
+        fill = page_fill(page)
+        page.draw_rect(page.rect, color=None, fill=fill, width=0, overlay=False)
+    painted = pdf_path.with_suffix(".painted.pdf")
+    doc.save(painted, garbage=4, deflate=True)
+    doc.close()
+    painted.replace(pdf_path)
 
 
 if __name__ == "__main__":
