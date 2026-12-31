@@ -6,7 +6,7 @@ export const landing = {
     dek: "A field manual for alignment, evaluation, control, governance, compute and security.",
     enter: "Open the handbook",
     pdf: "Download PDF",
-    pdfFile: "/AI_Safety_Handbook_V1_Jan2027.pdf",
+    pdfFile: "/AI_Safety_Handbook.pdf",
     other: "中文",
     factsTitle: "The field on 1 January 2027",
     facts: [
@@ -34,7 +34,7 @@ export const landing = {
     dek: "一部关于对齐、评估、控制、治理、算力与安全保障的领域手册。",
     enter: "打开手册",
     pdf: "下载 PDF",
-    pdfFile: "/AI_Safety_Handbook_V1_Jan2027_CN.pdf",
+    pdfFile: "/zh/AI_Safety_Handbook.pdf",
     other: "English",
     factsTitle: "2027 年 1 月 1 日的领域",
     facts: [

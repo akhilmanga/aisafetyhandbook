@@ -8,8 +8,9 @@ The English site starts at `/`. The Chinese edition starts at `/zh`.
 
 ## PDFs
 
-- English: **Download PDF** on `/` opens `public/AI_Safety_Handbook_V1_Jan2027.pdf` in a new tab. The same file is also at `/pdf`.
-- Chinese: **下载 PDF** on `/zh` opens `public/AI_Safety_Handbook_V1_Jan2027_CN.pdf` in a new tab. The same file is also at `/zh/pdf`.
+- English: **Download PDF** on `/` opens `/AI_Safety_Handbook.pdf` in a new tab. The English file is `public/AI_Safety_Handbook.pdf`. The same file is also shown at `/pdf`.
+- Chinese: **下载 PDF** on `/zh` opens `/zh/AI_Safety_Handbook.pdf` in a new tab. The Chinese file is `public/zh/AI_Safety_Handbook.pdf`. The same file is also shown at `/zh/pdf`.
+- The older addresses `/AI_Safety_Handbook_V1_Jan2027.pdf` and `/AI_Safety_Handbook_V1_Jan2027_CN.pdf` redirect to those files.
 - In both PDFs, each heading in Contents opens the matching chapter or section.
 
 ## Run locally

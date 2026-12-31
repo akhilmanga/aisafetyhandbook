@@ -387,6 +387,7 @@ def verify_contents(pdf_path: Path, lang: str) -> None:
 def build_one(lang: str, name: str) -> None:
     html_path = Path(f"/tmp/handbook-{lang}.html")
     pdf_path = OUT / name
+    pdf_path.parent.mkdir(parents=True, exist_ok=True)
     pages: dict[str, int] = {}
     for _ in range(4):
         html_path.write_text(document(lang, pages), encoding="utf-8")
@@ -405,7 +406,7 @@ def build_one(lang: str, name: str) -> None:
 
 def main() -> None:
     OUT.mkdir(exist_ok=True)
-    for lang, name in (("en", "AI_Safety_Handbook_V1_Jan2027.pdf"), ("zh", "AI_Safety_Handbook_V1_Jan2027_CN.pdf")):
+    for lang, name in (("en", "AI_Safety_Handbook.pdf"), ("zh", "zh/AI_Safety_Handbook.pdf")):
         build_one(lang, name)
 
 
